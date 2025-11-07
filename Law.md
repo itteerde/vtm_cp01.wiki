@@ -1,3 +1,15 @@
+- [The Six Traditions](#the-six-traditions)
+  * [The Masquerade](#the-masquerade)
+  * [The Domain](#the-domain)
+  * [The Progeny](#the-progeny)
+  * [The Accounting](#the-accounting)
+  * [Hospitality](#hospitality)
+  * [Destruction](#destruction)
+- [Technology](#technology)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## The Six Traditions
 
 > The Six Traditions form the core framework for governance among the Kindred. While they are interpreted in wildly different ways[,] and given various attention by individual princes and councils, they are ancient customs that no initiated Camarilla Kindred is unaware of. Even if they were, ignorance is no excuse for breaking them.
