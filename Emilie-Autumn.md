@@ -17,4 +17,5 @@ Where her politics are about safety first currently (that is since returning fro
 
 ## Philosophy
 
-- Being immortal playing the long game is acceptatble. If injustice cannot prevented now, being smart in not having a revolt that cannot succeed now, but rather preserve the records to allow justice later is acceptatble and might often be the better path to take. Being a historian is being a liberal rights advocate on the long arch that will eventually bent towards progress and justice.
+- Being immortal playing the long game is acceptatble. If injustice cannot prevented now, being smart in not having a revolt that cannot succeed now, but rather preserve the records to allow justice later is acceptatble and might often be the better path to take. Being a historian is being a liberal rights advocate on the long arch that will eventually bent towards progress and justice. [Justice delayed is justice denied](https://en.wikipedia.org/wiki/Justice_delayed_is_justice_denied) does apply much less if the injured party is immortal.
+- The `Jyhad` is a fact in every single `Kindred`, for any group of `Canites`. That has to inform the philosophy if it is meant to be relevant not just for the closest to `Humanity`, but also for those who by age or behavior have drifted away form `Humanity`, as the `Kindred`/ `Canites` do.
