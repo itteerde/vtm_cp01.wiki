@@ -5,8 +5,17 @@ Both brainstorming and collecting results. Material first, structure later.
 
 - (`Occult` [`Noddist`]) Researcher, `Science` and `Academic`.
 - Politician
+- Lorekeeper
+
+### Politician
 
 Where her politics are about safety first currently (that is since returning from `Topor`, even more so now in the volatile new `Prince`, `Sheriff` and `Coterie` situation. While, being `Kindred` eventually she would hunger for power, currently it is all about being diplomatic -- and useful to the powers that are. Currently politics probably means more authoring Republic like material, maybe an article here and there to nudge opinions very carefully than to do anything forceful, open, opposing (that is assuming The Prince is running things different from what Emilie would like society to be like, taking into consideration how central `Noddism` is in her world view, though in a very informed/ scientific manner).
+
+
+### Lorekeeper
+
+The character is the only one having taken anything from a `Loresheet`, went in deep, and might keep going with other `Loresheets`, such as `The Book of Nod`.
+
 
 
 ## Mechanics
