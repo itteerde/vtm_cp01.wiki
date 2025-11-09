@@ -1,5 +1,13 @@
-Both brainstorming and collecting results. Material first, structure later.
+- [Roles](#roles)
+  * [Politician](#politician)
+  * [Lorekeeper](#lorekeeper)
+- [Mechanics](#mechanics)
+- [Philosophy](#philosophy)
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
+Both brainstorming and collecting results. Material first, structure later.
 
 ## Roles
 
