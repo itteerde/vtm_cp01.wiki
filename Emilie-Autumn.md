@@ -16,3 +16,5 @@ Where her politics are about safety first currently (that is since returning fro
 
 
 ## Philosophy
+
+- Being immortal playing the long game is acceptatble. If injustice cannot prevented now, being smart in not having a revolt that cannot succeed now, but rather preserve the records to allow justice later is acceptatble and might often be the better path to take. Being a historian is being a liberal rights advocate on the long arch that will eventually bent towards progress and justice.
