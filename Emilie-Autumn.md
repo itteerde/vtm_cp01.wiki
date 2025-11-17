@@ -27,8 +27,10 @@ The character is the only one having taken anything from a `Loresheet`, went in 
 
 ## Mechanics
 
-<img width="999" height="802" alt="image" src="https://github.com/user-attachments/assets/d4056877-b996-4eed-b819-968809c64833" />
-<img width="431" height="533" alt="image" src="https://github.com/user-attachments/assets/186759e9-c232-4367-9d31-b306384194ed" />
+<img width="926" height="607" alt="image" src="https://github.com/user-attachments/assets/e0352e2c-144d-422b-a97a-814a13796b6c" />
+<img width="432" height="260" alt="image" src="https://github.com/user-attachments/assets/c5ed9718-a741-4fca-8394-c368785211f6" />
+<img width="887" height="576" alt="image" src="https://github.com/user-attachments/assets/afbc0671-fb85-4abf-b234-711cf4498308" />
+<img width="708" height="79" alt="image" src="https://github.com/user-attachments/assets/b6f808b1-27e2-40f7-b8a3-515a75fc29ae" />
 
 
 ## Philosophy
