@@ -5,8 +5,6 @@
 - [Philosophy](#philosophy)
 - [History](#history-and-visions-thereof)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 Both brainstorming and collecting results. Material first, structure later.
 
