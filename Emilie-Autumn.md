@@ -38,3 +38,8 @@ The character is the only one having taken anything from a `Loresheet`, went in 
 - The `Jyhad` is a fact in every single `Kindred`, for any group of `Canites`. That has to inform the philosophy if it is meant to be relevant not just for the closest to `Humanity`, but also for those who by age or behavior have drifted away form `Humanity`, as the `Kindred`/ `Canites` do.
 - If `The Endtimes` mean, through `The Bekonning`, that the elder vampires go away (in whatever way will not exist anymore soon), what does that mean for the younger ones remaining, but soon not being able to spawn new generations? They still can get more powerful, and they are still immortals. Wouldn't that be a golden age for the young vampires, ignoring `The Second Inquisition` and `Werwolves` (assume victory over both for though experiments)?
 - `Jyhad` has to be understood as the very central drive for **power** in every (or at least all but a minute minority [would be nice if there was some philosophers/sages at least really surpressing it well]) `Kindred` and usually is expressed in **strife** among each others, often just ending in **violence**. **Scheming** can be an expression of `Jyhad` though, so non-violent `Jyhad` is possible, just not real wholesome peace, rather more of tactical refrain from violence or even just **truce**.
+
+
+## History (and visions thereof)
+
+> Emilie did live her normal life [?] to [?], and experienced [?] to [?] and [?] till today. Beyond that it is studies and `Markavian` visions.
