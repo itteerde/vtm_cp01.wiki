@@ -41,6 +41,21 @@ The character is the only one having taken anything from a `Loresheet`, went in 
 - `Jyhad` has to be understood as the very central drive for **power** in every (or at least all but a minute minority [would be nice if there was some philosophers/sages at least really surpressing it well]) `Kindred` and usually is expressed in **strife** among each others, often just ending in **violence**. **Scheming** can be an expression of `Jyhad` though, so non-violent `Jyhad` is possible, just not real wholesome peace, rather more of tactical refrain from violence or even just **truce**.
 
 
+## Biography
+
+'\*' 1776-09-22 Trier, property of Haus Bourbon (Département de la Sarre).
+† 1805-09-22 Bayreuth, Principality of Bayreuth/ Margraviate of Brandenburg-Kulmbach.
+
+### Europe
+
+- After being risen in 1805 Emilie left Bayreuth and moved throughout Europe mostly driven by the Napoleonic Wars.
+
+### Chicago
+
+- Emilie was shiped to the U.S. by her Sire before he died.
+- Emilie has been a Vehme Hound in Chicago for a little under fory years. This means that she was recruited to the role by Joseph Peterson.
+
+
 ## History (and visions thereof)
 
 > Emilie did live her normal life [?] to [?], and experienced [?] to [?] and [?] till today. Beyond that it is studies and `Markavian` visions.
