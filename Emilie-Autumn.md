@@ -43,8 +43,8 @@ The character is the only one having taken anything from a `Loresheet`, went in 
 
 ## Biography
 
-'\*' 1776-09-22 Trier, property of Haus Bourbon (Département de la Sarre).
-† 1805-09-22 Bayreuth, Principality of Bayreuth/ Margraviate of Brandenburg-Kulmbach.
+- \* 1776-09-22 Trier, property of Haus Bourbon (Département de la Sarre).
+- † 1805-09-22 Bayreuth, Principality of Bayreuth/ Margraviate of Brandenburg-Kulmbach.
 
 ### Europe
 
