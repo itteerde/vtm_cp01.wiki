@@ -31,6 +31,8 @@ The character is the only one having taken anything from a `Loresheet`, went in 
 <img width="432" height="260" alt="image" src="https://github.com/user-attachments/assets/c5ed9718-a741-4fca-8394-c368785211f6" />
 <img width="887" height="576" alt="image" src="https://github.com/user-attachments/assets/afbc0671-fb85-4abf-b234-711cf4498308" />
 <img width="708" height="79" alt="image" src="https://github.com/user-attachments/assets/b6f808b1-27e2-40f7-b8a3-515a75fc29ae" />
+<img width="1001" height="804" alt="image" src="https://github.com/user-attachments/assets/21a998aa-bf98-4d2d-a0c1-e3f3030ee627" />
+
 
 
 ## Philosophy
